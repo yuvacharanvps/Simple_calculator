@@ -1,19 +1,37 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Quiz App</title>
+    <title>Simple Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="quiz-container">
-    <h1>Simple Quiz App</h1>
-    <div id="quiz">
-        <h2 id="question">Question text</h2>
-        <div id="answers"></div>
-        <button id="nextBtn">Next</button>
+<div class="calculator">
+    <h1>Calculator</h1>
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="appendValue('7')">7</button>
+        <button onclick="appendValue('8')">8</button>
+        <button onclick="appendValue('9')">9</button>
+        <button onclick="appendValue('/')">/</button>
+
+        <button onclick="appendValue('4')">4</button>
+        <button onclick="appendValue('5')">5</button>
+        <button onclick="appendValue('6')">6</button>
+        <button onclick="appendValue('*')">*</button>
+
+        <button onclick="appendValue('1')">1</button>
+        <button onclick="appendValue('2')">2</button>
+        <button onclick="appendValue('3')">3</button>
+        <button onclick="appendValue('-')">-</button>
+
+        <button onclick="appendValue('0')">0</button>
+        <button onclick="appendValue('.')">.</button>
+        <button onclick="calculate()">=</button>
+        <button onclick="appendValue('+')">+</button>
     </div>
-    <h2 id="result"></h2>
 </div>
 
 <script src="script.js"></script>
